@@ -18,7 +18,8 @@
             "skipFiles": [
                 "<node_internals>/**"
             ],
-            "type": "node"
+            "type": "node",
+            "runtimeExecutable": "/opt/homebrew/bin/node"
         },
         {
             "type": "node",
@@ -27,7 +28,8 @@
             "skipFiles": [
                 "<node_internals>/**"
             ],
-            "program": "${workspaceFolder}/index.js"
+            "program": "${workspaceFolder}/index.js",
+            "runtimeExecutable": "/opt/homebrew/bin/node"
         }
     ]
 }

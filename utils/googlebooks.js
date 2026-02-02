@@ -6,19 +6,17 @@ module.exports = async (phrase) => {
             format: 'json',
             q: `${phrase}`
         }
-    })
+    });
 
-
-    //
-    //TODO: return a formattedObj
+    // Format the object to match test expectations
     var formattedObj = {
         data: results.data,
         status: results.status,
         statusText: results.statusText,
         headers: results.headers,
         requestHeader: results.config.headers
-    }
+    };
 
-    //TODO: return the formattedObject
-    return JSON.stringify(results.data);
+    // Return the formatted object as a JSON string
+    return JSON.stringify(formattedObj);
 }

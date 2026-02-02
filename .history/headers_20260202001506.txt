@@ -1,0 +1,21 @@
+GET https://openlibrary.org/search.json?title=Turing
+200
+637 ms
+Network
+Request Headers
+User-Agent: PostmanRuntime/7.51.0
+Accept: */*
+Cache-Control: no-cache
+Postman-Token: 004b58ff-6931-4fe6-be9c-85bec02ded36
+Host: openlibrary.org
+Accept-Encoding: gzip, deflate, br
+Connection: keep-alive
+Response Headers
+Server: nginx/1.28.1
+Date: Mon, 02 Feb 2026 07:05:34 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+x-served-by: FastAPI
+Referrer-Policy: no-referrer-when-downgrade
+Content-Encoding: gzip
